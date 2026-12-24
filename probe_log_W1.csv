@@ -1,0 +1,4 @@
+seq,world,excluded_process,ledger_ref,probe_target,subtree_estimate,basis,unit,inventory_status,scope_sign_overlap,ledger_reference_status
+1,W1,p_apcr,2,APCr treatment-plant energy,0.40,declared probe-surfaced estimate,kg CO2e/t,excluded from principal inventory,unresolved,historical locator; not a verified current Table 3 row
+2,W1,p_ibaa,7,IBAA haulage to construction market,-0.20,declared probe-surfaced estimate,kg CO2e/t,excluded from principal inventory,unresolved,historical locator; not a verified current Table 3 row
+3,W1,p_transport,9,Collection-vehicle fuel production,0.30,declared probe-surfaced estimate,kg CO2e/t,excluded from principal inventory,unresolved,historical locator; not a verified current Table 3 row

@@ -1,0 +1,11 @@
+**Prepared files only: no repository has been changed. Use the contents of Upload as the replacement/addition set for the revised deposit. Keep the historical published record accessible; do not describe this local package as already deposited.**
+
+**Replace the 14 revised files with matching names. Retain the three unchanged files: conventional_baseline.csv, Appendix A_actant_register.xlsx and Table 2_contested_actants.xlsx. Add the new Table 6, comparison, sensitivity, documentation and reproduction files. The source_manifest.csv identifies the original supplied bytes; manifest_sha256.csv identifies this prepared upload set.**
+
+**The v5_reliability.csv file is intentionally a status/withdrawal record, not a replacement empirical study. Likewise the omission, consistency and traceability files explicitly withdraw unsupported interpretations. Do not carry the older claims forward as current evidence.**
+
+**Keep your verified creator information and existing authorized license; this package does not invent or change them. Record the actual version label and DOI supplied by Zenodo after publication. Any description stating that the package contains no code must be updated because a revision reproduction script is now included.**
+
+**Suggested description: This revised deposit contains the study-generated Actant Register, revised Decision Ledger, exploratory probe records and revision-stage calculation reconstructions supporting the RLCA manuscript. It includes corrected A02 capital-override comparisons, Table 6 and numerical Figure 7 data. Capital and alternative metals factors remain illustrative. Successful Eq. (7) termination, physical completeness and independent validation have not been demonstrated. Prior reliability placeholders and unsupported closure/bound claims are withdrawn from the current evidence. Third-party sources are identified by citation and are not redistributed.**
+
+**After publication, align the actual version DOI and file descriptions with the manuscript data statement and submission materials. Distinguish archived records from revision-stage reconstructions. Do not claim that a local preparation or upload alone resolves all manuscript and submission issues.**

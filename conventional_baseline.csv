@@ -1,0 +1,12 @@
+line,kg_CO2e_per_t
+combustion_fossil_co2,438.9
+ch4,0.1
+n2o,1.7
+consumables,14
+gross_emissions,454.7
+elec_credit,-280.815714
+heat_credit,-94.4
+metals_credit_flat,-40
+total_offsets,-415.215714
+net_gwp,39.484286
+landfill_counterfactual_net,346.509512

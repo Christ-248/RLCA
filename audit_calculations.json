@@ -1,0 +1,8 @@
+{
+  "scope": "Internal arithmetic verification only, not independent validation",
+  "W1": "35.4642857142857142857142857",
+  "W2": "1.3276190476190476190476190",
+  "conventional": "39.4842857142857142857142857",
+  "Table6_affected_rows": 5,
+  "Eq7": "fails under assumed disjointness; actual scope and overlap unresolved"
+}

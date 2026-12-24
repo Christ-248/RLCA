@@ -1,0 +1,101 @@
+file,location,before,after,reason
+Table 3_decision_ledger.xlsx,table3_decision_ledger,Earlier deposited table,Current manuscript table,"Aligned identifiers, mechanisms, evidence status and scenario labels"
+Table 4_inventory.xlsx,table4_inventory,Earlier deposited table,Current manuscript table,"Aligned identifiers, mechanisms, evidence status and scenario labels"
+Table5_scenario_grid.xlsx,table5_scenario_grid,Earlier deposited table,Current manuscript table,"Aligned identifiers, mechanisms, evidence status and scenario labels"
+calculation_workbook.xlsx,Inputs!C12,=-(C10/C11*C12),=-(C9/C10*C11),Corrected self-referential input formula
+calculation_workbook.xlsx,Inputs!C19,=-(C16*C18+C17*C19),=-(C15*C17+C16*C18),Corrected self-referential input formula
+calculation_workbook.xlsx,Inputs!A1,Documented inputs (blue = hardcoded; black = derived in-sheet),Inputs: reported source assumptions and declared illustrative parameters,Clarified input status or added termination parameters
+calculation_workbook.xlsx,Inputs!E21,[25] (stack-measurement basis),Manuscript Section 6.3: alternative stack-based estimate from Arup [49]; not a paired measurement,Clarified input status or added termination parameters
+calculation_workbook.xlsx,Inputs!E23,Derived: 438.90 x 0.415 / 0.45 = 404.7626...,Derived: 438.90 x 0.415 / 0.45 = 404.763333333...,Clarified input status or added termination parameters
+calculation_workbook.xlsx,Inputs!C24,None,0.005,Clarified input status or added termination parameters
+calculation_workbook.xlsx,Inputs!B24,None,EPSILON,Clarified input status or added termination parameters
+calculation_workbook.xlsx,Inputs!D24,None,fraction,Clarified input status or added termination parameters
+calculation_workbook.xlsx,Inputs!E24,None,Declared termination tolerance,Clarified input status or added termination parameters
+calculation_workbook.xlsx,Inputs!C25,None,2,Clarified input status or added termination parameters
+calculation_workbook.xlsx,Inputs!B25,None,LAMBDA,Clarified input status or added termination parameters
+calculation_workbook.xlsx,Inputs!D25,None,dimensionless,Clarified input status or added termination parameters
+calculation_workbook.xlsx,Inputs!E25,None,Illustrative multiplier; no verified omission bound,Clarified input status or added termination parameters
+calculation_workbook.xlsx,README!B4,"Purpose: reproduces every numerical value reported in Tables 4 and 5, the Section 5",Reconstruction of the revised Tables 4-6 and numerical Figures 5-7.,Align workbook scope with revised evidence
+calculation_workbook.xlsx,README!B5,"G / theta diagnostic, and the Section 7 sensitivity spans of the revised manuscript,","Conditional declared-input calculations, not independent validation.",Align workbook scope with revised evidence
+calculation_workbook.xlsx,README!B6,"step by step, with live formulas. Change any blue input and every result updates.",Live formulas retain unrounded inputs. Corrected cells and new sheets are bold.,Align workbook scope with revised evidence
+calculation_workbook.xlsx,README!B15,"It is a verification record, not the original study working file. No code was","It is a revision reconstruction, not the original study working file.",Align workbook scope with revised evidence
+calculation_workbook.xlsx,README!B16,produced by the study: the reconstruction is a signed aggregation over the,The accompanying Python reproduction script was prepared for this revision.,Align workbook scope with revised evidence
+calculation_workbook.xlsx,README!B17,"documented contribution records (manuscript, Formalisation section).",Neither the workbook nor script demonstrates physical completeness or validation.,Align workbook scope with revised evidence
+calculation_workbook.xlsx,README!B22,Sheets: Inputs | Table4_steps | Table5_steps | G_and_threshold | Sensitivity,Added sheets: Threshold_sweep | Table6 | Omission | Fig7,Align workbook scope with revised evidence
+calculation_workbook.xlsx,G_and_threshold!B10,Documented screening/probe record,Unresolved excluded magnitude U01,Do not identify unexplained magnitudes as documented processes
+calculation_workbook.xlsx,G_and_threshold!B11,Documented screening/probe record,Unresolved excluded magnitude U02,Do not identify unexplained magnitudes as documented processes
+calculation_workbook.xlsx,G_and_threshold!B12,Documented screening/probe record,Unresolved excluded magnitude U03,Do not identify unexplained magnitudes as documented processes
+calculation_workbook.xlsx,G_and_threshold!D10,None,"Identity, sign and mapping unresolved; U01 is a reconstruction label",Do not identify unexplained magnitudes as documented processes
+calculation_workbook.xlsx,G_and_threshold!D11,None,"Identity, sign and mapping unresolved; U02 is a reconstruction label",Do not identify unexplained magnitudes as documented processes
+calculation_workbook.xlsx,G_and_threshold!D12,None,"Identity, sign and mapping unresolved; U03 is a reconstruction label",Do not identify unexplained magnitudes as documented processes
+calculation_workbook.xlsx,Table5_steps!A1,"Table 5 stack-measurement basis (1087.24 kg CO2/t), net kg CO2e/t","Table 5 alternative stack-based estimate, net kg CO2e/t",Avoid claiming measured equivalence
+calculation_workbook.xlsx,Sensitivity!E4,One-at-a-time; conditional on documented inputs,Deterministic contrast; capital and metals factors remain illustrative,Qualify sensitivity evidence
+calculation_workbook.xlsx,Sensitivity!E5,One-at-a-time; conditional on documented inputs,Deterministic contrast; capital and metals factors remain illustrative,Qualify sensitivity evidence
+calculation_Steps.xlsx,calculation_steps!D10,438.90+1.80+14.00+0-280.82-94.40-40.00,438.90+1.80+14.00-(527000/700000*373)-94.40-40.00,Show unrounded operands consistent with reported total
+calculation_Steps.xlsx,calculation_steps!D11,438.90+1.80+14.00+18.00-280.82-94.40-62.02,438.90+1.80+14.00+18.00-(527000/700000*373)-94.40-62.02,Show unrounded operands consistent with reported total
+calculation_Steps.xlsx,calculation_steps!D12,404.76+1.80+14.00+18.00-280.82-94.40-62.02,(438.90*0.415/0.45)+1.80+14.00+18.00-(527000/700000*373)-94.40-62.02,Show unrounded operands consistent with reported total
+calculation_Steps.xlsx,calculation_steps!D20,440.70+14.00+280.82+18.00+94.40+62.02+3.00+1.06+2.00,440.70+14.00+(527000/700000*373)+18.00+94.40+62.02+3.00+1.06+2.00,Show unrounded operands consistent with reported total
+calculation_Steps.xlsx,calculation_steps!D21,G(W1) - (438.90-404.76),G(W1)-(438.90-438.90*0.415/0.45),Show unrounded operands consistent with reported total
+calculation_Steps.xlsx,calculation_steps!D24,975.33x0.33+1.80+14.00+18.00-280.82-94.40-62.02,(438.90/0.45)*0.33+1.80+14.00+18.00-(527000/700000*373)-94.40-62.02,Show unrounded operands consistent with reported total
+calculation_Steps.xlsx,calculation_steps!D25,975.33x0.50+1.80+14.00+18.00-280.82-94.40-62.02,(438.90/0.45)*0.50+1.80+14.00+18.00-(527000/700000*373)-94.40-62.02,Show unrounded operands consistent with reported total
+calculation_Steps.xlsx,calculation_steps!D26,438.90+1.80+14.00+18.00-280.82+0-62.02,438.90+1.80+14.00+18.00-(527000/700000*373)-62.02,Show unrounded operands consistent with reported total
+calculation_Steps.xlsx,calculation_steps!D27,438.90+1.80+14.00+18.00-252.73-94.40-62.02,438.90+1.80+14.00+18.00-(527000/700000*373)*0.9-94.40-62.02,Show unrounded operands consistent with reported total
+calculation_Steps.xlsx,calculation_steps!D28,438.90+1.80+14.00+18.00-308.90-94.40-62.02,438.90+1.80+14.00+18.00-(527000/700000*373)*1.1-94.40-62.02,Show unrounded operands consistent with reported total
+calculation_Steps.xlsx,calculation_steps!D15,1087.24x0.45+1.80+14.00+0-280.82-94.40-40.00,1087.24*.45+1.80+14+0-(527000/700000*373)-94.40-40,Show unrounded operands consistent with reported total
+calculation_Steps.xlsx,calculation_steps!D16,1087.24x0.415+1.80+14.00+0-280.82-94.40-40.00,1087.24*.415+1.80+14+0-(527000/700000*373)-94.40-40,Show unrounded operands consistent with reported total
+calculation_Steps.xlsx,calculation_steps!D17,1087.24x0.45+1.80+14.00+18.00-280.82-94.40-62.02,1087.24*.45+1.80+14+18-(527000/700000*373)-94.40-62.02,Show unrounded operands consistent with reported total
+calculation_Steps.xlsx,calculation_steps!D18,1087.24x0.415+1.80+14.00+18.00-280.82-94.40-62.02,1087.24*.415+1.80+14+18-(527000/700000*373)-94.40-62.02,Show unrounded operands consistent with reported total
+calculation_Steps.xlsx,calculation_steps!E10,39.484286,=438.90+1.80+14.00-(527000/700000*373)-94.40-40.00,Make arithmetic executable
+calculation_Steps.xlsx,calculation_steps!E11,35.464286,=438.90+1.80+14.00+18.00-(527000/700000*373)-94.40-62.02,Make arithmetic executable
+calculation_Steps.xlsx,calculation_steps!E12,1.327619,=(438.90*0.415/0.45)+1.80+14.00+18.00-(527000/700000*373)-94.40-62.02,Make arithmetic executable
+calculation_Steps.xlsx,calculation_steps!E15,89.842286,=1087.24*.45+1.80+14+0-(527000/700000*373)-94.40-40,Make arithmetic executable
+calculation_Steps.xlsx,calculation_steps!E16,51.788886,=1087.24*.415+1.80+14+0-(527000/700000*373)-94.40-40,Make arithmetic executable
+calculation_Steps.xlsx,calculation_steps!E17,85.822286,=1087.24*.45+1.80+14+18-(527000/700000*373)-94.40-62.02,Make arithmetic executable
+calculation_Steps.xlsx,calculation_steps!E18,47.768886,=1087.24*.415+1.80+14+18-(527000/700000*373)-94.40-62.02,Make arithmetic executable
+calculation_Steps.xlsx,calculation_steps!E20,915.995714,=440.70+14.00+(527000/700000*373)+18.00+94.40+62.02+3.00+1.06+2.00,Make arithmetic executable
+calculation_Steps.xlsx,calculation_steps!E24,-81.575714,=(438.90/0.45)*0.33+1.80+14.00+18.00-(527000/700000*373)-94.40-62.02,Make arithmetic executable
+calculation_Steps.xlsx,calculation_steps!E25,84.230952,=(438.90/0.45)*0.50+1.80+14.00+18.00-(527000/700000*373)-94.40-62.02,Make arithmetic executable
+calculation_Steps.xlsx,calculation_steps!E26,129.864286,=438.90+1.80+14.00+18.00-(527000/700000*373)-62.02,Make arithmetic executable
+calculation_Steps.xlsx,calculation_steps!E27,63.545857,=438.90+1.80+14.00+18.00-(527000/700000*373)*0.9-94.40-62.02,Make arithmetic executable
+calculation_Steps.xlsx,calculation_steps!E28,7.382714,=438.90+1.80+14.00+18.00-(527000/700000*373)*1.1-94.40-62.02,Make arithmetic executable
+calculation_Steps.xlsx,calculation_steps!E21,881.859048,=E20-(438.90-438.90*0.415/0.45),Use unrounded W2 contribution
+calculation_Steps.xlsx,calculation_steps!E22,9.159957,=0.01*E20,Link calculated result
+calculation_Steps.xlsx,calculation_steps!E23,8.81859,=0.01*E21,Link calculated result
+calculation_Steps.xlsx,calculation_steps!E13,-4.02,=E11-E10,Link calculated result
+calculation_Steps.xlsx,calculation_steps!E14,-34.136667,=E12-E11,Link calculated result
+calculation_Steps.xlsx,calculation_steps!E19,-4.02,=E17-E15,Link calculated result
+calculation_Steps.xlsx,calculation_steps!F10,39.48,"=ROUND(E10,2)",Reported rounding from calculation
+calculation_Steps.xlsx,calculation_steps!F11,35.46,"=ROUND(E11,2)",Reported rounding from calculation
+calculation_Steps.xlsx,calculation_steps!F12,1.33,"=ROUND(E12,2)",Reported rounding from calculation
+calculation_Steps.xlsx,calculation_steps!F13,-4.02,"=ROUND(E13,2)",Reported rounding from calculation
+calculation_Steps.xlsx,calculation_steps!F14,-34.14,"=ROUND(E14,2)",Reported rounding from calculation
+calculation_Steps.xlsx,calculation_steps!F15,89.84,"=ROUND(E15,2)",Reported rounding from calculation
+calculation_Steps.xlsx,calculation_steps!F16,51.79,"=ROUND(E16,2)",Reported rounding from calculation
+calculation_Steps.xlsx,calculation_steps!F17,85.82,"=ROUND(E17,2)",Reported rounding from calculation
+calculation_Steps.xlsx,calculation_steps!F18,47.77,"=ROUND(E18,2)",Reported rounding from calculation
+calculation_Steps.xlsx,calculation_steps!F19,-4.02,"=ROUND(E19,2)",Reported rounding from calculation
+calculation_Steps.xlsx,calculation_steps!F20,915.995714,"=ROUND(E20,6)",Reported rounding from calculation
+calculation_Steps.xlsx,calculation_steps!F21,881.859048,"=ROUND(E21,6)",Reported rounding from calculation
+calculation_Steps.xlsx,calculation_steps!F22,9.16,"=ROUND(E22,2)",Reported rounding from calculation
+calculation_Steps.xlsx,calculation_steps!F23,8.82,"=ROUND(E23,2)",Reported rounding from calculation
+calculation_Steps.xlsx,calculation_steps!F24,-81.58,"=ROUND(E24,2)",Reported rounding from calculation
+calculation_Steps.xlsx,calculation_steps!F25,84.23,"=ROUND(E25,2)",Reported rounding from calculation
+calculation_Steps.xlsx,calculation_steps!F26,129.86,"=ROUND(E26,2)",Reported rounding from calculation
+calculation_Steps.xlsx,calculation_steps!F27,63.55,"=ROUND(E27,2)",Reported rounding from calculation
+calculation_Steps.xlsx,calculation_steps!F28,7.38,"=ROUND(E28,2)",Reported rounding from calculation
+probe_log_W1.csv,all rows,Historical estimates without explicit scope status,Values retained; limitations appended,Avoid claiming resolved probe coverage
+probe_log_W2.csv,all rows,Historical estimates without explicit scope status,Values retained; limitations appended,Avoid claiming resolved probe coverage
+inputs_provenance.csv,factor and electricity notes,Implied database/capital derivation; 750 kWh/t,Explicit illustrative status; 752.857142857 kWh/t,Do not invent empirical support
+v5_reliability.csv,all rows,Placeholder statistics or blanket passed status,Explicit evidence-status record,Remove unsupported empirical validation/closure claims
+v7_traceability.csv,all rows,Placeholder statistics or blanket passed status,Explicit evidence-status record,Remove unsupported empirical validation/closure claims
+v3_theta_sweep_W1.csv,whole file or added sheets,prior state or absent,revised reconstruction,"Corrected A02 retention, 21.46 and five records at 2/3/5%; removed unsupported count/termination fields"
+v3_theta_sweep_W2.csv,whole file or added sheets,prior state or absent,revised reconstruction,"Corrected A02 retention, -12.67 and five records at 3/5%; 2% unchanged; removed unsupported fields"
+proposition1_omission_bound.csv,whole file or added sheets,prior state or absent,revised reconstruction,Replaced bound_holds and 99% capture claims with conditional Eq7 diagnostic and explicit unresolved status
+v1_consistency.csv,whole file or added sheets,prior state or absent,revised reconstruction,Retained arithmetic reconciliation; withdrew unsupported mass/energy/matrix and validation claims
+calculation_workbook.xlsx,whole file or added sheets,prior state or absent,revised reconstruction,"Added live Threshold_sweep, Table6, Omission and Fig7 sheets; fixed formulas and recalculated dependent results"
+table6_override_comparison.csv,whole file or added sheets,prior state or absent,revised reconstruction,Added five affected world/threshold rows with archived/corrected nets and record counts
+threshold_sweep_comparison.csv,whole file or added sheets,prior state or absent,revised reconstruction,Added both modes for all tested thresholds
+figure7_sensitivity.csv,whole file or added sheets,prior state or absent,revised reconstruction,Added all signed lower/upper endpoint data for both scenarios
+calculation_records_W1_W2.csv,whole file or added sheets,prior state or absent,revised reconstruction,Added full-precision component reconciliation
+calculation_inputs.json,whole file or added sheets,prior state or absent,revised reconstruction,Added declared input set for reproducible reconstruction
+scripts/reproduce.py,whole file or added sheets,prior state or absent,revised reconstruction,Added revision-stage arithmetic reproduction script
